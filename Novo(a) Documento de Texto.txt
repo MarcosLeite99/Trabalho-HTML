@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfólio — Seu Nome</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="logo">Seu Nome</h1>
+        <nav class="nav">
+          <a href="#sobre">Sobre</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <button id="themeToggle" class="btn small">Tema</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h2>Olá — sou estudante de Análise e Desenvolvimento de Sistemas</h2>
+          <p class="lead">Estudo na Uninter, 3º semestre. Estou aprendendo desenvolvimento web, bancos de dados e lógica de programação.</p>
+          <div class="actions">
+            <a class="btn" href="#projetos">Ver projetos</a>
+            <a class="btn outline" href="mailto:seu.email@exemplo.com">Entrar em contato</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="container section about">
+        <h3>Sobre mim</h3>
+        <p>Sou estudante no 3º semestre do curso de Análise e Desenvolvimento de Sistemas na Uninter. Tenho interesse em desenvolvimento web, lógica e automação. Estou construindo projetos para aprender e consolidar conceitos.</p>
+        <ul class="about-list">
+          <li><strong>Curso:</strong> Análise e Desenvolvimento de Sistemas — Uninter</li>
+          <li><strong>Semestre:</strong> 3º</li>
+          <li><strong>Áreas de interesse:</strong> Front-end, Back-end, Bancos de dados</li>
+        </ul>
+      </section>
+
+      <section id="projetos" class="container section projects">
+        <h3>Projetos</h3>
+        <p class="muted">Projetos de estudo e exercícios — edite e substitua pelos seus.</p>
+        <div class="grid">
+          <article class="card">
+            <h4>Projeto 1 — Página pessoal</h4>
+            <p>Uma página estática criada com HTML e CSS para praticar layout responsivo.</p>
+            <p class="tags">HTML • CSS</p>
+            <a class="small" href="#" onclick="return false">Ver código</a>
+          </article>
+
+          <article class="card">
+            <h4>Projeto 2 — ToDo App (JS)</h4>
+            <p>Aplicação simples com JavaScript para gerenciar tarefas locais (localStorage).</p>
+            <p class="tags">JavaScript • DOM</p>
+            <a class="small" href="#" onclick="return false">Demo</a>
+          </article>
+
+          <article class="card">
+            <h4>Projeto 3 — CRUD básico</h4>
+            <p>Exercício de backend com Node/Express (ou linguagem preferida) para entender rotas e persistência.</p>
+            <p class="tags">Node.js • Express • Banco de dados</p>
+            <a class="small" href="#" onclick="return false">Repositório</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="habilidades" class="container section skills">
+        <h3>Habilidades</h3>
+        <ul class="skills-list">
+          <li>HTML5</li>
+          <li>CSS3 (Flexbox, Grid)</li>
+          <li>JavaScript básico</li>
+          <li>Noções de SQL</li>
+          <li>Controle de versão (Git)</li>
+        </ul>
+      </section>
+
+      <section id="educacao" class="container section education">
+        <h3>Educação</h3>
+        <p><strong>Uninter</strong> — Análise e Desenvolvimento de Sistemas (3º semestre)</p>
+      </section>
+
+      <section id="contato" class="container section contact">
+        <h3>Contato</h3>
+        <p>Quer conversar sobre um projeto ou oportunidade? Envie uma mensagem.</p>
+        <form id="contactForm">
+          <label>Nome<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Mensagem<textarea name="message" rows="4" required></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Enviar</button>
+            <button type="reset" class="btn outline">Limpar</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Feito por <strong>Seu Nome</strong> — Estudante de ADS (Uninter)</p>
+        <p class="muted">Atualize este arquivo com seus dados reais e links para repositórios.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
